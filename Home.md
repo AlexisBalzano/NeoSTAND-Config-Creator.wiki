@@ -13,7 +13,8 @@ A minimal config file looks like:
 ```json
 {
   "version": "1.0.0",
-  "ICAO": "LFPG"
+  "ICAO": "LFPG",
+  "Coordinates": "43.633086:1.369442:5000",
   "STAND": {
     "A01": {
       "Coordinates": "43.633086:1.369442:25"
@@ -28,6 +29,10 @@ A minimal config file looks like:
 - **version**:  
   *Type*: string  
   *Description*: Indicates the config version. Must match the `version.json` file from Github config _(if using remote config)_
+
+- **Coordinates**:  
+  *Type*: string  
+  *Description*: Center coordinates of airport + radius of airport in meters
 
 - **STAND**:  
   *Type*: object  
