@@ -109,7 +109,7 @@ Each stand in the `STAND` section can define the following options:
 {
   "version": "v1.0.0",
   "ICAO": "LFBO",
-  "Coordinates": "43.633086:1.369442:25",
+  "Coordinates": "43.633086:1.369442:3000",
   "Stands": {
     "V10": {
       "Coordinates": "43.633086:1.369442:25",
