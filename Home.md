@@ -94,7 +94,7 @@ Each stand in the `STAND` section can define the following options:
 - *Type*: integer
 - *Description*: Used to determined if stand should be assigned before other valid stands.
 - *Possible Values*: Any integer.
-- *Behavior*: Lowest priority from remaining stands will be assigned.
+- *Behavior*: Lowest priority from remaining stands will be assigned. **Good practice:** Stands with more restrictions should have a lower priority than stands with less restrictions
 
 ### `Apron`
 - *Type*: boolean
