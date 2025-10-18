@@ -50,11 +50,11 @@ Each stand in the `STAND` section can define the following options:
 - *Description*: Restricts the Stand to a specific Size.
 - *Possible Values*:
   - `"A"`: Wingspan < 15m
-  - `"B"`: Wingspan < 24m
-  - `"C"`: Wingspan < 36m
-  - `"D"`: Wingspan < 52m
-  - `"E"`: Wingspan < 65m
-  - `"F"`: Wingspan < 80m
+  - `"B"`: 15m < Wingspan < 24m
+  - `"C"`: 24m < Wingspan < 36m
+  - `"D"`: 36m < Wingspan < 52m
+  - `"E"`: 52m < Wingspan < 65m
+  - `"F"`: 65 < Wingspan < 80m
 - *Behavior*: If set, only aircraft with a matching size Code will be assigned this stand. If not set or `"ABCDEF"`, the stand is not restricted by Code. Can be multiple (ex: "ABCDE" to only refuse > 80m or "EF" to only accept < 52m).
 
 ### `Use`
