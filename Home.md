@@ -139,6 +139,26 @@ Each stand in the `STAND` section can define the following options:
 
 ---
 
+## Good Practices
+### Priority
+During initial creation of the config, try using theses values of priority for each stand class. Those will be adjusted with on network testing after release. <br>
+| Class        | Type      | Priority |
+|--------------|-----------|-----------|
+| Airliners    | Main      | 50        |
+| Airliners    | Fallback  | 70        |
+| Cargo        | Main      | 60        |
+| Cargo        | Fallback  | 80        |
+| GA           | Main      | 0         |
+| Helicopters  | Main      | -20       |
+| APRON        | Main      | -10       |
+
+### Stand Radius
+Make the radius as big as possible to accommodate every simulator/scenery combination as it is used to detect if aircrafts are on this stand.
+
+### Stand Overlap
+- Different stand overlap should be as minimal as possible
+- Same stand but different variants (ex: 23,23A,...) can overlap if they have different priority or aircraft Code are exclusive (ex: "BC" and "DEF"). Otherwise, stand detection will select the first stand numerically then alphabetically.
+
 ## Notes
 
 - Any of these option can be omitted to indicate that there is no restrictions.
