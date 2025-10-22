@@ -47,7 +47,7 @@ Each stand in the `STAND` section can define the following options:
 
 ### `Code`
 - *Type*: string
-- *Description*: Restricts the Stand to a specific Size.
+- *Description*: Restricts the Stand to Sizes.
 - *Possible Values*:
   - `"A"`: Wingspan < 15m
   - `"B"`: 15m < Wingspan < 24m
@@ -64,14 +64,14 @@ Each stand in the `STAND` section can define the following options:
 
 ### `Use`
 - *Type*: string
-- *Description*: Restricts the Stand to specific types of aircraft/operation.
+- *Description*: Restricts the Stand specific types of aircraft/operation.
 - *Possible Values*:
   - `"A"`: Airliner
   - `"P"`: General Aviation
   - `"H"`: Helicopter
   - `"M"`: Military
   - `"C"`: Cargo
-- *Behavior*: Only aircraft matching the specified type will be considered for this stand. If omitted, the stand is not restricted by type. Can be multiple (ex: "AC" to accept Airliners and Cargo.
+- *Behavior*: Only aircraft matching the specified type will be considered for this stand. If omitted, the stand is not restricted by type. Can be multiple (ex: "AC" to accept Airliners and Cargo).
 
 ### `Schengen`
 - *Type*: boolean
