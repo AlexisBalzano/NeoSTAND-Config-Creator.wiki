@@ -95,6 +95,20 @@ Each stand in the `STAND` section can define the following options:
 - *Possible Values*: Blocked Stands name.
 - *Behavior*: If set to `["V10", "V08"]`, when this stand is assigned, it will block assignation of "V10" & "V08".
 
+### `Remark`
+- *Type*: Object
+- *Description*: Used to display remark based on aircraft code on tag/list.
+- *Possible Values*: **Key**: string containing concerned Codes (ex: "ABC" to display to all aircraft under 36m), **value**: string containing remark to display.
+- *Structure*:
+```json
+{
+  "Remark": {
+    "BCD": "Push N Yellow line",
+    "EF": "Push N Block S2"
+  }
+}
+```
+
 ### `Priority`
 - *Type*: integer
 - *Description*: Used to determined if stand should be assigned before other valid stands.
