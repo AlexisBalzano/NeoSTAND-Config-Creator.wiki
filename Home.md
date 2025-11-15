@@ -116,10 +116,10 @@ Each stand in the `STAND` section can define the following options:
 - *Behavior*: Lowest priority from remaining stands will be assigned. **Good practice:** Stands with more restrictions should have a lower priority than stands with less restrictions
 
 ### `Apron`
-- *Type*: boolean
+- *Type*: object
 - *Description*: Used to consider "stand" as an apron containing multiple unnamed stands.
-- *Possible Values*: `true`/`false`.
-- *Behavior*: If `true`, the "stand" is not considered occupied when assigned to a pilot, ence it can be assigned to multiple. Used to depict Terminal/Apron assignation instead of specific stand number.
+- *Parameters*: `Size`: integer, max allowed aircraft in apron (2->100), *Optional* Coordinates: array of "lat:lon" (3->10) used to define apron.
+- *Behavior*: If defined, the "stand" is not considered occupied when assigned to a pilot until Size is reached, hence it can be assigned to multiple. Used to depict Terminal/Apron assignation instead of specific stand number.
 ---
 
 ## Example
