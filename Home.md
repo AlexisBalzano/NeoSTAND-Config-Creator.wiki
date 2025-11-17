@@ -17,10 +17,12 @@ A minimal config file looks like:
   "Coordinates": "43.633086:1.369442:5000",
   "STAND": {
     "A01": {
-      "Coordinates": "43.633086:1.369442:25"
+      "Coordinates": "43.633086:1.369442:25",
+      "Priority": 1
     },
     "B05": {
-      "Coordinates": "43.632854:1.368977:25"
+      "Coordinates": "43.632854:1.368977:25",
+      "Priority": 99
     }
   }
 }
@@ -37,7 +39,8 @@ A minimal config file looks like:
 - **STAND**:  
   *Type*: object  
   *Description*: A dictionary where each key is a stand name (e.g., "A01", "B05") and the value is a set of options for that stand. <br>
-  *Coordinates*: Set of coordinates in Decimal Degrees and radius of the Stand
+  *Coordinates*: Set of coordinates in Decimal Degrees and radius of the Stand,<br>
+  *Priority*: Integer used to distinguished stands when they have same restrictions,
 
 ---
 
